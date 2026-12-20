@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f4f6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 26px;
+    color: #292929;
+}
+
+header p {
+    color: #888888;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.display {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: right;
+    margin-bottom: 20px;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#previous-operand {
+    color: #888888;
+    font-size: 16px;
+    min-height: 22px;
+}
+
+#current-operand {
+    color: #222222;
+    font-size: 32px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 9px;
+    background: #f0f0f0;
+    color: #333333;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #e3e3e3;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+
+.clear,
+.delete {
+    background: #fce9e2;
+    color: #c65e36;
+}
+
+.clear:hover,
+.delete:hover {
+    background: #f8d8cc;
+}
+
+.operator {
+    background: #fff0e6;
+    color: #d97838;
+}
+
+.operator:hover {
+    background: #ffe1cd;
+}
+
+.equals {
+    background: #e58b4b;
+    color: #ffffff;
+    grid-row: span 2;
+    height: auto;
+}
+
+.equals:hover {
+    background: #cf7436;
+}
+
+
+.zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 18px;
+    }
+
+}
